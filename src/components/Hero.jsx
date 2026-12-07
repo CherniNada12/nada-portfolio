@@ -1,3 +1,4 @@
+
 import { motion } from "framer-motion";
 import { ArrowUpRight, Download } from "lucide-react";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa6";
@@ -32,24 +33,47 @@ export default function Hero({ t }) {
             <TypedRole roles={t.roles} />
           </h2>
 
-          <p className="hero-description">{t.description}</p>
+          <p className="hero-description">
+            {t.description}
+          </p>
 
           <div className="hero-socials">
-            <a className="social-btn linkedin" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <a
+              className="social-btn linkedin"
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
               <FaLinkedinIn size={20} />
             </a>
-            <a className="social-btn github" href={GITHUB_URL} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+
+            <a
+              className="social-btn github"
+              href={GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
               <FaGithub size={22} />
             </a>
           </div>
 
-          {/* Action principale : le CV. Action secondaire : les projets. */}
+          {/* Action principale : téléchargement du CV */}
           <div className="hero-buttons">
-            <a href="/CV-Nada-Cherni.pdf" className="button button-primary" download>
+            <a
+              href="/CV-Nada-Cherni.pdf"
+              className="button button-primary"
+              download="CV-Nada-Cherni.pdf"
+            >
               <Download size={17} />
               {t.ctaCv}
             </a>
-            <a href="#projects" className="button button-secondary">
+
+            <a
+              href="#projects"
+              className="button button-secondary"
+            >
               {t.ctaProjects}
               <ArrowUpRight size={17} />
             </a>
