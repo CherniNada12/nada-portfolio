@@ -1,3 +1,4 @@
+
 {
   "name": "nada-cherni-portfolio",
   "private": true,
@@ -7,6 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
   },
   "dependencies": {
     "framer-motion": "^12.23.24",
